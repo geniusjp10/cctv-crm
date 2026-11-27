@@ -1,0 +1,14 @@
+{
+  "name": "cctv-service-crm",
+  "version": "1.0.0",
+  "description": "Complaint, task, technician and payment CRM for a CCTV business. Web app + installable Android app (PWA).",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "demo": "DEMO=1 node server.js",
+    "test": "node test.js"
+  },
+  "engines": { "node": ">=22.5" },
+  "license": "UNLICENSED",
+  "private": true
+}
